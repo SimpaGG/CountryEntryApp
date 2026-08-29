@@ -145,6 +145,40 @@ enum RequirementCategory {
         }
     }
 
+    /// Hero-card gradient. Kept slightly darker than the plain `color`
+    /// so white text stays readable in both light and dark mode.
+    var gradient: LinearGradient {
+        let colors: [Color]
+        switch self {
+        case .visaFree:
+            colors = [Color(red: 0.09, green: 0.64, blue: 0.29), Color(red: 0.02, green: 0.44, blue: 0.25)]
+        case .visaOnArrival:
+            colors = [Color(red: 0.13, green: 0.59, blue: 0.53), Color(red: 0.04, green: 0.41, blue: 0.42)]
+        case .eta, .eVisa:
+            colors = [Color(red: 0.93, green: 0.55, blue: 0.13), Color(red: 0.78, green: 0.36, blue: 0.06)]
+        case .visaRequired:
+            colors = [Color(red: 0.85, green: 0.24, blue: 0.22), Color(red: 0.62, green: 0.11, blue: 0.16)]
+        case .noAdmission:
+            colors = [Color(red: 0.25, green: 0.25, blue: 0.28), Color(red: 0.09, green: 0.09, blue: 0.11)]
+        case .unknown:
+            colors = [Color(red: 0.52, green: 0.53, blue: 0.56), Color(red: 0.36, green: 0.37, blue: 0.40)]
+        }
+        return LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+    }
+
+    /// Short badge text used on the hero card.
+    var shortLabel: String {
+        switch self {
+        case .visaFree: return "Visa Free"
+        case .visaOnArrival: return "Visa on Arrival"
+        case .eta: return "eTA Required"
+        case .eVisa: return "e-Visa Required"
+        case .visaRequired: return "Visa Required"
+        case .noAdmission: return "No Admission"
+        case .unknown: return "Unknown"
+        }
+    }
+
     var systemImage: String {
         switch self {
         case .visaFree, .visaOnArrival: return "checkmark.circle.fill"

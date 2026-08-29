@@ -9,7 +9,10 @@ struct CountryPickerView: View {
 
     private var filtered: [Country] {
         guard !query.isEmpty else { return countries }
-        return countries.filter { $0.name.localizedCaseInsensitiveContains(query) }
+        return countries.filter {
+            $0.name.localizedCaseInsensitiveContains(query) ||
+            $0.code.localizedCaseInsensitiveContains(query)
+        }
     }
 
     var body: some View {
@@ -19,16 +22,22 @@ struct CountryPickerView: View {
                     selection = country
                     dismiss()
                 } label: {
-                    HStack {
+                    HStack(spacing: 14) {
                         Text(country.flag)
+                            .font(.title2)
                         Text(country.name)
                             .foregroundColor(.primary)
                         Spacer()
                         if selection?.code == country.code {
-                            Image(systemName: "checkmark")
+                            Image(systemName: "checkmark.circle.fill")
                                 .foregroundColor(.accentColor)
+                        } else {
+                            Text(country.code)
+                                .font(.caption.weight(.medium))
+                                .foregroundColor(Color(.tertiaryLabel))
                         }
                     }
+                    .padding(.vertical, 2)
                 }
             }
             .listStyle(.plain)
