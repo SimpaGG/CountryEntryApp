@@ -8,6 +8,7 @@ final class DataStore: ObservableObject {
     @Published var loadError: String?
 
     private var requirements: [String: [String: RequirementEntry]] = [:]
+    private var enrichments: [String: DestinationEnrichment] = [:]
 
     /// The upstream dataset's own "last updated" date.
     /// Source: github.com/imorte/passport-index-data (MIT licensed), a successor to
@@ -17,6 +18,7 @@ final class DataStore: ObservableObject {
     init() {
         loadCountries()
         loadRequirements()
+        loadEnrichments()
     }
 
     private func loadCountries() {
@@ -45,10 +47,24 @@ final class DataStore: ObservableObject {
         }
     }
 
+    /// Curated details are optional and destination-keyed; missing entries are fine.
+    /// Loaded quietly — a broken enrichments file should never break the core lookup.
+    private func loadEnrichments() {
+        guard let url = Bundle.main.url(forResource: "enrichments", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let decoded = try? JSONDecoder().decode([String: DestinationEnrichment].self, from: data)
+        else { return }
+        enrichments = decoded
+    }
+
     /// Returns nil if the passport and destination are the same country, or if no
     /// data exists for this specific pair.
     func lookup(passport: String, destination: String) -> RequirementEntry? {
         guard passport != destination else { return nil }
         return requirements[passport]?[destination]
+    }
+
+    func enrichment(for destination: String) -> DestinationEnrichment? {
+        enrichments[destination]
     }
 }

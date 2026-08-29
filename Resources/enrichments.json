@@ -1,0 +1,50 @@
+{
+  "NA": {
+    "fee": "NAD 1,600 (≈ €82)",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://eservices.mhaiss.gov.na/",
+    "linkLabel": "Namibia eVisa portal",
+    "notes": "Since 1 April 2025 Namibia charges most non-African passport holders for entry. The visa on arrival is available at major airports and border posts, but applying online in advance is recommended to skip queues.",
+    "lastChecked": "2026-08-29"
+  },
+  "US": {
+    "fee": "USD 40 (ESTA)",
+    "feeFor": ["eta"],
+    "link": "https://esta.cbp.dhs.gov/",
+    "linkLabel": "Official ESTA site",
+    "notes": "ESTA is valid for 2 years and multiple visits. Apply only via the official site — third-party sites charge large markups.",
+    "lastChecked": "2026-08-29"
+  },
+  "GB": {
+    "fee": "GBP 16 (ETA)",
+    "feeFor": ["eta"],
+    "link": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+    "linkLabel": "UK ETA — GOV.UK",
+    "notes": "The UK ETA is valid for 2 years and multiple visits. Apply via the official GOV.UK app or site only.",
+    "lastChecked": "2026-08-29"
+  },
+  "KE": {
+    "fee": "≈ USD 34 (eTA)",
+    "feeFor": ["eta", "e-visa"],
+    "link": "https://www.etakenya.go.ke/",
+    "linkLabel": "Kenya eTA portal",
+    "notes": "Kenya replaced visas with an electronic travel authorisation for most nationalities. Apply at least a few days before travel.",
+    "lastChecked": "2026-08-29"
+  },
+  "EG": {
+    "fee": "USD 25 (single entry)",
+    "feeFor": ["e-visa", "visa on arrival"],
+    "link": "https://visa2egypt.gov.eg/",
+    "linkLabel": "Egypt e-Visa portal",
+    "notes": "Single-entry e-visa USD 25, multiple-entry USD 60. Visa on arrival is also available for many nationalities at the same price, cash only.",
+    "lastChecked": "2026-08-29"
+  },
+  "IN": {
+    "fee": "from USD 25 (e-Tourist visa)",
+    "feeFor": ["e-visa"],
+    "link": "https://indianvisaonline.gov.in/evisa/",
+    "linkLabel": "India e-Visa portal",
+    "notes": "Fee depends on visa length and season. Apply via the official portal only — lookalike sites charge heavy markups.",
+    "lastChecked": "2026-08-29"
+  }
+}

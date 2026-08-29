@@ -25,6 +25,71 @@ struct RequirementEntry: Codable {
     let days: Int?
 }
 
+/// Curated per-destination details layered on top of the bilateral table:
+/// fees, official application links, and practical notes. Hand-maintained in
+/// enrichments.json — no free dataset provides this information.
+struct DestinationEnrichment: Codable {
+    let fee: String?
+    /// Base statuses the fee applies to (e.g. only when the result is
+    /// "visa on arrival"), so exempt passports don't see an irrelevant fee.
+    let feeFor: [String]?
+    let link: String?
+    let linkLabel: String?
+    let notes: String?
+    let lastChecked: String?
+
+    func feeApplies(to status: String) -> Bool {
+        guard fee != nil else { return false }
+        guard let feeFor else { return true }
+        return feeFor.contains(status.lowercased())
+    }
+}
+
+/// Why the user is travelling. The bilateral table reflects short visits
+/// (tourism); other purposes get honest general guidance until per-country
+/// purpose rules are curated.
+enum TravelPurpose: String, CaseIterable, Identifiable {
+    case tourism = "Tourism"
+    case business = "Business"
+    case work = "Work"
+    case study = "Study"
+    case transit = "Transit"
+
+    var id: String { rawValue }
+
+    var systemImage: String {
+        switch self {
+        case .tourism: return "beach.umbrella"
+        case .business: return "briefcase"
+        case .work: return "hammer"
+        case .study: return "graduationcap"
+        case .transit: return "airplane"
+        }
+    }
+
+    /// Caveat shown with the result when the base rule may not cover this purpose.
+    var caveat: String? {
+        switch self {
+        case .tourism:
+            return nil
+        case .business:
+            return "Short business visits (meetings, conferences, negotiations) usually follow the same rules as tourism — but any paid or hands-on work does not."
+        case .work:
+            return "Tourist entry rules do not apply to employment. Nearly every country requires a dedicated work visa or permit arranged before travel, regardless of what is shown above."
+        case .study:
+            return "Short courses may be fine on tourist entry, but longer study almost always requires a student visa — even where tourist entry is visa-free."
+        case .transit:
+            return "If you stay airside many countries don't require entry at all, while some require a transit visa even without leaving the airport. Check both the airport's and your airline's rules."
+        }
+    }
+
+    /// Whether the base result should be visually de-emphasised because it
+    /// likely doesn't answer the user's real question.
+    var overridesBaseRule: Bool {
+        self == .work || self == .study
+    }
+}
+
 enum RequirementCategory {
     case visaFree
     case visaOnArrival
