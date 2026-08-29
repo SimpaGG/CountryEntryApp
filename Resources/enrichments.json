@@ -1,34 +1,54 @@
 {
-  "NA": {
-    "fee": "NAD 1,600 (≈ €82)",
-    "feeFor": ["visa on arrival", "e-visa"],
-    "link": "https://eservices.mhaiss.gov.na/",
-    "linkLabel": "Namibia eVisa portal",
-    "notes": "Since 1 April 2025 Namibia charges most non-African passport holders for entry. The visa on arrival is available at major airports and border posts, but applying online in advance is recommended to skip queues.",
-    "lastChecked": "2026-08-29"
-  },
-  "US": {
-    "fee": "USD 40 (ESTA)",
+  "AU": {
+    "fee": "Free (eVisitor, subclass 651)",
     "feeFor": ["eta"],
-    "link": "https://esta.cbp.dhs.gov/",
-    "linkLabel": "Official ESTA site",
-    "notes": "ESTA is valid for 2 years and multiple visits. Apply only via the official site — third-party sites charge large markups.",
+    "link": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+    "linkLabel": "eVisitor — Home Affairs",
+    "notes": "European passport holders use the free eVisitor, valid 12 months for stays up to 3 months. The paid ETA app (AUD 20) is for other nationalities — and avoid third-party sites that charge for the free visa.",
     "lastChecked": "2026-08-29"
   },
-  "GB": {
-    "fee": "GBP 16 (ETA)",
+  "AZ": {
+    "fee": "≈ USD 26 (e-visa)",
+    "feeFor": ["e-visa"],
+    "link": "https://evisa.gov.az/",
+    "linkLabel": "Azerbaijan ASAN eVisa",
+    "notes": "Standard processing takes 3 working days; urgent (3 hours) costs more. Single entry, 30 days.",
+    "lastChecked": "2026-08-29"
+  },
+  "BT": {
+    "fee": "USD 40 visa + USD 100/night SDF",
+    "feeFor": ["e-visa", "visa required"],
+    "link": "https://immi.gov.bt/",
+    "linkLabel": "Bhutan Immigration",
+    "notes": "Bhutan charges a Sustainable Development Fee of USD 100 per night on top of the one-time USD 40 visa fee. Apply online or via a licensed tour operator.",
+    "lastChecked": "2026-08-29"
+  },
+  "CA": {
+    "fee": "CAD 7 (eTA)",
     "feeFor": ["eta"],
-    "link": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
-    "linkLabel": "UK ETA — GOV.UK",
-    "notes": "The UK ETA is valid for 2 years and multiple visits. Apply via the official GOV.UK app or site only.",
+    "link": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta.html",
+    "linkLabel": "Official eTA — Canada.ca",
+    "notes": "The eTA is valid 5 years and multiple visits. Apply only on the official Canada.ca site — lookalike sites charge large markups for this CAD 7 permit.",
     "lastChecked": "2026-08-29"
   },
-  "KE": {
-    "fee": "≈ USD 34 (eTA)",
-    "feeFor": ["eta", "e-visa"],
-    "link": "https://www.etakenya.go.ke/",
-    "linkLabel": "Kenya eTA portal",
-    "notes": "Kenya replaced visas with an electronic travel authorisation for most nationalities. Apply at least a few days before travel.",
+  "CN": {
+    "link": "https://www.mfa.gov.cn/eng/",
+    "linkLabel": "China MFA — visa policy",
+    "notes": "China currently waives visas for Swedish (and many European) passports for short visits under a unilateral trial policy, extended through 2026. This is a trial arrangement and can change — re-check close to travel.",
+    "lastChecked": "2026-08-29"
+  },
+  "CU": {
+    "fee": "≈ EUR 22 (eVisa, from Europe)",
+    "feeFor": ["e-visa"],
+    "link": "https://evisacuba.cu/",
+    "linkLabel": "Cuba eVisa portal",
+    "notes": "The eVisa replaced Cuba's paper tourist card in mid-2025 and allows 90 days. You must also complete the free D'Viajeros arrival form online and carry proof of travel health insurance.",
+    "lastChecked": "2026-08-29"
+  },
+  "DO": {
+    "link": "https://eticket.migracion.gob.do/",
+    "linkLabel": "Dominican Republic e-Ticket",
+    "notes": "Entry is visa-free, but everyone must complete the free electronic entry/exit form (e-Ticket) online before arrival and departure.",
     "lastChecked": "2026-08-29"
   },
   "EG": {
@@ -39,12 +59,198 @@
     "notes": "Single-entry e-visa USD 25, multiple-entry USD 60. Visa on arrival is also available for many nationalities at the same price, cash only.",
     "lastChecked": "2026-08-29"
   },
+  "ET": {
+    "fee": "≈ USD 52 (30-day e-visa)",
+    "feeFor": ["e-visa", "visa on arrival"],
+    "link": "https://www.evisa.gov.et/",
+    "linkLabel": "Ethiopia eVisa portal",
+    "notes": "Apply online before travel — the e-visa is strongly recommended over relying on arrival processing at Addis Ababa airport.",
+    "lastChecked": "2026-08-29"
+  },
+  "GB": {
+    "fee": "GBP 16 (ETA)",
+    "feeFor": ["eta"],
+    "link": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+    "linkLabel": "UK ETA — GOV.UK",
+    "notes": "The UK ETA is valid for 2 years and multiple visits. Apply via the official GOV.UK app or site only.",
+    "lastChecked": "2026-08-29"
+  },
+  "ID": {
+    "fee": "IDR 500,000 (≈ EUR 28)",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://molina.imigrasi.go.id/",
+    "linkLabel": "Indonesia e-VOA portal",
+    "notes": "The visa on arrival allows 30 days and can be extended once for another 30 days. Paying online in advance (e-VOA) skips the airport queue. Bali also charges a separate small tourist levy.",
+    "lastChecked": "2026-08-29"
+  },
+  "IL": {
+    "fee": "NIS 25 (≈ EUR 6, ETA-IL)",
+    "feeFor": ["eta"],
+    "link": "https://israel-entry.piba.gov.il/",
+    "linkLabel": "Official ETA-IL portal",
+    "notes": "ETA-IL is mandatory for visa-exempt travellers, valid up to 2 years. Apply at least 72 hours before departure. Check current travel advisories before booking.",
+    "lastChecked": "2026-08-29"
+  },
   "IN": {
     "fee": "from USD 25 (e-Tourist visa)",
     "feeFor": ["e-visa"],
     "link": "https://indianvisaonline.gov.in/evisa/",
     "linkLabel": "India e-Visa portal",
     "notes": "Fee depends on visa length and season. Apply via the official portal only — lookalike sites charge heavy markups.",
+    "lastChecked": "2026-08-29"
+  },
+  "JO": {
+    "fee": "JOD 40 (≈ EUR 51)",
+    "feeFor": ["visa on arrival"],
+    "link": "https://www.jordanpass.jo/",
+    "linkLabel": "Jordan Pass",
+    "notes": "If you're visiting Petra, the Jordan Pass (from JOD 70) includes both the entry visa and site tickets and usually saves money. Visa on arrival requires a minimum 3-night stay to avoid departure fees.",
+    "lastChecked": "2026-08-29"
+  },
+  "KE": {
+    "fee": "≈ USD 34 (eTA)",
+    "feeFor": ["eta", "e-visa"],
+    "link": "https://www.etakenya.go.ke/",
+    "linkLabel": "Kenya eTA portal",
+    "notes": "Kenya replaced visas with an electronic travel authorisation for most nationalities. Apply at least a few days before travel.",
+    "lastChecked": "2026-08-29"
+  },
+  "KH": {
+    "fee": "USD 30 on arrival / USD 36 e-visa",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://www.evisa.gov.kh/",
+    "linkLabel": "Cambodia eVisa portal",
+    "notes": "Tourist visa allows 30 days. The e-visa (USD 30 + 6 processing) is accepted at major airports and main land crossings; on arrival bring USD cash and a passport photo.",
+    "lastChecked": "2026-08-29"
+  },
+  "KR": {
+    "fee": "KRW 10,000 (K-ETA)",
+    "feeFor": ["eta"],
+    "link": "https://www.k-eta.go.kr/",
+    "linkLabel": "Official K-ETA site",
+    "notes": "South Korea has temporarily waived the K-ETA requirement for Sweden and many other countries under a trial running through 2026 — entry is currently visa- and K-ETA-free for short visits. If the waiver lapses, the K-ETA costs KRW 10,000.",
+    "lastChecked": "2026-08-29"
+  },
+  "LA": {
+    "fee": "≈ USD 40 on arrival / USD 50 e-visa",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://laoevisa.gov.la/",
+    "linkLabel": "Laos eVisa portal",
+    "notes": "The exact on-arrival fee varies slightly by nationality; bring crisp USD cash and a passport photo. The e-visa is accepted at major entry points only.",
+    "lastChecked": "2026-08-29"
+  },
+  "LK": {
+    "fee": "Free for EU passports (ETA still required)",
+    "feeFor": ["eta", "visa on arrival", "e-visa"],
+    "link": "https://www.eta.gov.lk/",
+    "linkLabel": "Sri Lanka ETA portal",
+    "notes": "Sri Lanka waives the ETA fee for around 40 nationalities including most of the EU, but you must still apply online before travel. Other nationalities pay up to USD 50.",
+    "lastChecked": "2026-08-29"
+  },
+  "MV": {
+    "fee": "Free (visa on arrival, 30 days)",
+    "feeFor": ["visa on arrival"],
+    "link": "https://imuga.immigration.gov.mv/",
+    "linkLabel": "Maldives IMUGA portal",
+    "notes": "All nationalities get a free 30-day visa on arrival, but everyone must submit the free Traveller Declaration on IMUGA within 96 hours before both arrival and departure.",
+    "lastChecked": "2026-08-29"
+  },
+  "MY": {
+    "link": "https://imigresen-online.imi.gov.my/mdac/main",
+    "linkLabel": "Malaysia Digital Arrival Card",
+    "notes": "Entry is visa-free, but the free Malaysia Digital Arrival Card (MDAC) must be submitted online within 3 days before arrival.",
+    "lastChecked": "2026-08-29"
+  },
+  "NA": {
+    "fee": "NAD 1,600 (≈ EUR 82)",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://eservices.mhaiss.gov.na/",
+    "linkLabel": "Namibia eVisa portal",
+    "notes": "Since 1 April 2025 Namibia charges most non-African passport holders for entry. The visa on arrival is available at major airports and border posts, but applying online in advance is recommended to skip queues.",
+    "lastChecked": "2026-08-29"
+  },
+  "NP": {
+    "fee": "USD 30 (15 days) / USD 50 (30 days)",
+    "feeFor": ["visa on arrival"],
+    "link": "https://www.immigration.gov.np/",
+    "linkLabel": "Nepal Immigration",
+    "notes": "Visa on arrival at Kathmandu airport: USD 30 for 15 days, USD 50 for 30 days, USD 125 for 90 days. Payable in major currencies; queues can be long — the online pre-arrival form speeds things up.",
+    "lastChecked": "2026-08-29"
+  },
+  "NZ": {
+    "fee": "NZD 117 total (NZeTA + IVL)",
+    "feeFor": ["eta"],
+    "link": "https://nzeta.immigration.govt.nz/",
+    "linkLabel": "Official NZeTA site",
+    "notes": "The NZeTA (NZD 17 online) is valid 2 years, but every request also pays the NZD 100 International Visitor Levy. Apply on the official site only.",
+    "lastChecked": "2026-08-29"
+  },
+  "OM": {
+    "fee": "OMR 20 (≈ EUR 47, 30-day e-visa)",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://evisa.rop.gov.om/",
+    "linkLabel": "Oman eVisa portal",
+    "notes": "Many European nationalities can enter visa-free for short stays (up to 14 days) — check the current rules before paying. Longer stays need the 30-day e-visa.",
+    "lastChecked": "2026-08-29"
+  },
+  "QA": {
+    "fee": "Free (visa waiver on arrival)",
+    "feeFor": ["visa on arrival"],
+    "link": "https://hayya.qa/",
+    "linkLabel": "Hayya platform",
+    "notes": "European passports receive a free multi-entry visa waiver on arrival. Proof of accommodation and onward travel may be requested; the Hayya platform handles advance registration.",
+    "lastChecked": "2026-08-29"
+  },
+  "RU": {
+    "fee": "≈ USD 52 (unified e-visa)",
+    "feeFor": ["e-visa"],
+    "link": "https://evisa.kdmid.ru/",
+    "linkLabel": "Russia unified e-visa",
+    "notes": "The unified e-visa allows 16 days and must be applied for at least 4 days before travel. Note there are currently no direct flights from the EU and several land borders are closed — check current travel advisories.",
+    "lastChecked": "2026-08-29"
+  },
+  "SA": {
+    "fee": "SAR 535 (≈ EUR 130) incl. insurance",
+    "feeFor": ["visa on arrival", "e-visa", "eta"],
+    "link": "https://visa.visitsaudi.com/",
+    "linkLabel": "Visit Saudi eVisa",
+    "notes": "The one-year multiple-entry tourist eVisa includes mandatory health insurance. Visa on arrival is slightly cheaper (SAR 480) but the online eVisa avoids airport queues.",
+    "lastChecked": "2026-08-29"
+  },
+  "SG": {
+    "link": "https://eservices.ica.gov.sg/sgarrivalcard/",
+    "linkLabel": "SG Arrival Card",
+    "notes": "Entry is visa-free, but the free SG Arrival Card must be submitted online within 3 days before arrival.",
+    "lastChecked": "2026-08-29"
+  },
+  "TH": {
+    "link": "https://tdac.immigration.go.th/",
+    "linkLabel": "Thailand Digital Arrival Card",
+    "notes": "Entry is visa-free for 60 days, but every air traveller must complete the free Thailand Digital Arrival Card (TDAC) online within 72 hours before arrival. Stays can be extended once locally for 30 days.",
+    "lastChecked": "2026-08-29"
+  },
+  "TZ": {
+    "fee": "USD 50 (single entry)",
+    "feeFor": ["visa on arrival", "e-visa"],
+    "link": "https://visa.immigration.go.tz/",
+    "linkLabel": "Tanzania eVisa portal",
+    "notes": "The USD 50 ordinary visa covers 90 days including Zanzibar. Apply online in advance — arrival queues at Kilimanjaro and Zanzibar can be long. Zanzibar also requires mandatory local travel insurance.",
+    "lastChecked": "2026-08-29"
+  },
+  "US": {
+    "fee": "USD 40 (ESTA)",
+    "feeFor": ["eta"],
+    "link": "https://esta.cbp.dhs.gov/",
+    "linkLabel": "Official ESTA site",
+    "notes": "ESTA is valid for 2 years and multiple visits. Apply only via the official site — third-party sites charge large markups.",
+    "lastChecked": "2026-08-29"
+  },
+  "VN": {
+    "fee": "USD 25 (e-visa, if staying > 45 days)",
+    "feeFor": ["e-visa", "visa required"],
+    "link": "https://evisa.gov.vn/",
+    "linkLabel": "Vietnam eVisa portal",
+    "notes": "Swedish passports enter visa-free for up to 45 days. For longer trips the 90-day e-visa costs USD 25 (single) or USD 50 (multiple entry).",
     "lastChecked": "2026-08-29"
   }
 }
